@@ -407,7 +407,7 @@ $('x').onclick=()=>$('dlg').close();$('prev').onclick=()=>go(-1);$('next').oncli
 $('big').onclick=()=>$('dlg').close();
 $('dlg').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(1);if(e.key==='ArrowRight')go(-1)});
 
-document.querySelectorAll('[data-wa]').forEach(a=>{a.href+='?text='+encodeURIComponent('أهلًا مصطفى، شفت أعمالك على الموقع. اسم عيادتي: ');a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href+='?text='+encodeURIComponent('أهلًا يا دكتور مصطفى، شفت شغلك على الموقع وعايز أعرف التفاصيل.');a.target='_blank';a.rel='noopener'});
 $('copy').onclick=()=>navigator.clipboard.writeText('01119093566').then(()=>$('copy').textContent='اتنسخ',()=>getSelection().selectAllChildren($('tel')));
 }
 </script>
