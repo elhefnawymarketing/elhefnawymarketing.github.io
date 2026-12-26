@@ -86,7 +86,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 </style>
 <header class="top"><div class="in">
   <a href="#top" aria-label="الحفناوي، أول الصفحة"><img src="img/logo.svg?v=2" alt="الحفناوي Medical Marketing" width="395" height="100"></a>
-  <nav aria-label="أقسام الصفحة"><a href="#sadeem">سديم</a><a href="#zilal">ظلال الحرمين</a><a href="#designs">شغل العيادات</a><a href="#about">عنّي</a></nav>
+  <nav aria-label="أقسام الصفحة"><a href="#sadeem">سديم</a><a href="#zilal">ظلال الحرمين</a><a href="#clinics">شغل العيادات</a><a href="#about">عنّي</a></nav>
   <a class="btn sun" data-wa href="https://wa.me/201119093566">تواصل واتساب</a>
 </div></header>
 
@@ -152,17 +152,19 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 
 <style>
 .offer{padding-block:clamp(44px,5vw,72px);border-bottom:1px solid #002c5126}
-.offer .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(24px,3vw,44px)}
-.offer h2{font-size:21px;line-height:1.5;margin-bottom:6px}
+.offer>h2{max-width:1240px;margin:0 auto clamp(26px,3vw,40px)}
+.offer .in{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px clamp(20px,2.4vw,36px)}
+.offer h3{font-size:20px;line-height:1.5;margin-bottom:6px}
 .offer p{line-height:1.6}
-@media(max-width:900px){.offer .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1080px){.offer .in{grid-template-columns:repeat(2,minmax(0,1fr))}.offer .in>:last-child{grid-column:1/-1}}
 @media(max-width:480px){.offer .in{grid-template-columns:minmax(0,1fr);gap:22px}}
 </style>
-<section class="band offer" aria-label="الخدمات"><div class="in">
-  <div><h2>خطة محتوى</h2><p>أفكار وكتابة وجدول نشر مبني على أسئلة جمهورك.</p></div>
-  <div><h2>تصاميم</h2><p>سلاسل بوستات بفكرة واحدة ومحتوى متجدد.</p></div>
-  <div><h2>ريلز ومونتاج</h2><p>سكريبت ومونتاج وموشن، من تصويرك أو من الصفر.</p></div>
-  <div><h2>هوية بصرية</h2><p>لوجو وألوان وخط وقوالب جاهزة لصفحتك.</p></div>
+<section class="band offer" id="clinics"><h2>هنعمل إيه لعيادتك؟</h2><div class="in">
+  <div><h3>خطة محتوى</h3><p>أفكار وكتابة وجدول نشر مبني على أسئلة جمهورك.</p></div>
+  <div><h3>تصاميم</h3><p>سلاسل بوستات بفكرة واحدة ومحتوى متجدد.</p></div>
+  <div><h3>ريلز ومونتاج</h3><p>سكريبت ومونتاج وموشن، من تصويرك أو من الصفر.</p></div>
+  <div><h3>هوية بصرية</h3><p>لوجو وألوان وخط وقوالب جاهزة لصفحتك.</p></div>
+  <div><h3>الرد على الرسائل</h3><p>بنرد على اللي بيسأل صفحتك عن المواعيد والعنوان والحجز.</p></div>
 </div></section>
 
 <style>
