@@ -83,7 +83,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 </style>
 <header class="top"><div class="in">
   <a href="#top" aria-label="الحفناوي، أول الصفحة"><img src="img/logo.svg?v=2" alt="الحفناوي Medical Marketing" width="395" height="100"></a>
-  <nav aria-label="أقسام الصفحة"><a href="#sadeem">سديم</a><a href="#designs">شغل العيادات</a><a href="#about">عنّي</a><a href="#outside">خبرة تانية</a><a href="#identity">الهوية</a></nav>
+  <nav aria-label="أقسام الصفحة"><a href="#sadeem">سديم</a><a href="#designs">شغل العيادات</a><a href="#about">عنّي</a><a href="#outside">خبرة تانية</a></nav>
   <a class="btn sun" data-wa href="https://wa.me/201119093566">تواصل واتساب</a>
 </div></header>
 
@@ -307,31 +307,6 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
   <div id="brands"></div>
 </div></section>
 
-<style>
-.id{background:var(--ice)}
-.id .open{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px clamp(32px,6vw,88px);align-items:center;margin-bottom:clamp(40px,5vw,68px)}
-.id .lead{font-size:18px;margin-top:14px;max-width:34em}
-.mark{width:min(440px,100%);height:auto}
-.sw{display:grid;grid-template-columns:4fr 3fr 1fr 2fr;height:76px;margin-top:34px}
-.sw i{display:block}
-.ty{margin-top:14px;color:var(--soft);font-size:15px}
-.ids,.ids div{display:flex;gap:14px}
-.ids{flex-direction:column}
-.ids div>*{flex:var(--r) 1 0}
-.ids [data-k] img{aspect-ratio:var(--r);object-fit:cover}
-@media(max-width:760px){.id .open{grid-template-columns:minmax(0,1fr)}.ids,.ids div{gap:8px}.ids>div{flex-direction:column}.ids>div>*{flex:none}}
-</style>
-<section class="band id" id="identity"><div class="in">
-  <div class="open">
-    <div><h2>هوية كاملة، من اللوجو لحد ورق الجوابات</h2>
-    <p class="lead">هوية الحفناوي نفسها. حرف الحاء بقى مغناطيس، والبرق قدامه شرارة الجذب. لونين وخط واحد وشَرطة مايلة، ومنهم طلع كل اللي تحت.</p></div>
-    <div><img class="mark" src="img/logo-color.svg?v=2" alt="لوجو الحفناوي: حرف الحاء على شكل مغناطيس وقدامه برقتين، وجنبه الاسم و Medical Marketing" width="395" height="100">
-    <div class="sw" role="img" aria-label="ألوان الهوية: كحلي، أصفر، أصفر فاتح، وأوف وايت"><i style="background:#002C51"></i><i style="background:#FFC21F"></i><i style="background:#FFD95A"></i><i style="background:#F7F7F7"></i></div>
-    <p class="ty">كحلي وأصفر، وخط Alexandria</p></div>
-  </div>
-  <div class="ids" id="ids"></div>
-</div></section>
-
 </main>
 
 <style>
@@ -382,7 +357,6 @@ const N={ // اسم ملف الصورة في فولدر img : عنوان الت�
  'zq-watch':'هل يلبس المحرم الساعة؟','zq-plane':'متى أُحرم وأنا في الطائرة؟','zq-umbrella':'هل يستعمل المحرم المظلة؟','zq-hair':'الحلق أم التقصير؟',
  'zb-papers':'حقيبة الأوراق','zb-men':'حقيبة الرجل','zb-women':'حقيبة المعتمرة','zb-map':'مسجد الجعرانة','z-arch':'فندق سنود الروضة',
  'z-vivian':'فندق فيفيان، الششة','z-voco':'فندق فوكو مكة، الاستقبال','z-musalla':'فندق فيفيان، المصلى','z-concorde':'فندق كونكورد منى',
- 'id-card1':'الكارت الشخصي، الوش','id-card2':'الكارت الشخصي، الضهر','id-post1':'بوست: فكرة','id-post2':'بوست: نصايح','id-letter':'ليتر هيد','id-roll':'رول أب',
  duel:'خشب ولا نحاسي؟',coffee:'قهوتك مظبوطة بضغطة زرار'};
 const CLINIC=[
  {t:'كل تخصص وله فكرته',m:'نماذج لعيادات جلدية وأطفال وعيون وباطنة',a:'البوست الطبي بيتكرر من عيادة للتانية، مهما اختلف التخصص.',b:'فكرة من حياة المريض نفسه: ليمونة مكان غطا الكريم، رسمة طفل لدكتوره، لوحة نظر بتكلّمك، ولمبة تابلوه العربية.',i:['derm','peds','eye','internal']},
@@ -399,12 +373,11 @@ const card=k=>`<button type="button" data-k="${k}" aria-label="اعرض تصمي
 const words=s=>`<div><h3>${s.t}</h3><p class="meta">${s.m}</p><dl><div><dt>التحدي</dt><dd>${s.a}</dd></div><div><dt>الفكرة</dt><dd>${s.b}</dd></div></dl></div>`;
 const study=s=>`<article class="case"><div class="lead-img">${card(s.i[0])}</div><div class="side">${words(s)}<div class="th" style="--c:${s.i.length-1}">${s.i.slice(1).map(card).join('')}</div></div></article>`;
 // حيطة البداية: كل تصميم من ستايل مختلف. الرقم بعد الاسم = العرض على الطول.
-$('wall').innerHTML=[['sd-goal','z-holiday','derm','duel'],['evict','sd-book','id-card2 1.8','eye','zb-men'],['peds','r-c-implant .5625','site','piano']].map(c=>`<div>${c.map(x=>{const[k,r]=x.split(' ');return`<img src="img/${k}.webp" alt=""${r?` style="--r:${r}"`:''}>`}).join('')}</div>`).join('');
+$('wall').innerHTML=[['sd-goal','z-holiday','derm','duel'],['evict','sd-book','z-web 1.62','eye','zb-men'],['peds','r-c-implant .5625','site','piano']].map(c=>`<div>${c.map(x=>{const[k,r]=x.split(' ');return`<img src="img/${k}.webp" alt=""${r?` style="--r:${r}"`:''}>`}).join('')}</div>`).join('');
 $('sdbook').innerHTML=card('sd-book');
 $('sdwork').innerHTML=['sd-goal','sd-inside','sd-hadith'].map(card).join('');
 $('sets').innerHTML=CLINIC.map(study).join('');
-{const c=(k,r)=>card(k).replace('<button','<button style="--r:'+r+'"');
-$('ids').innerHTML=`<div>${c('id-card1',1.8)}${c('id-card2',1.8)}</div><div><div style="--r:1.6">${c('id-post1',.8)}${c('id-post2',.8)}</div><div style="--r:1.132">${c('id-letter',.707)}${c('id-roll',.425)}</div></div>`;}
+{const c=(k,r)=>card(k).replace('<button','<button style="--r:'+r+'"');}
 $('zsets').innerHTML=ZILAL.map(s=>`<div class="set"><div><h3>${s.t}</h3><p>${s.d}</p></div><div class="th" style="--c:4">${s.i.map(card).join('')}</div></div>`).join('');
 $('brands').innerHTML=`<article class="case flat">${words(RAFAYE)}<div class="pair">${['duel','coffee'].map(card).join('')}</div></article>`;
 $('links').insertAdjacentHTML('afterbegin',Object.entries(LINKS).filter(x=>x[1]).map(([n,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${n}</a></li>`).join(''));
