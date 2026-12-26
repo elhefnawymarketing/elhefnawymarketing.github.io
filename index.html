@@ -239,8 +239,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
   <div class="open">
     <div>
       <p class="meta">ظلال الحرمين، فنادق وعمرة في مكة. دوري: التسويق والمحتوى</p>
-      <h2>نجاوب المعتمر قبل ما يحجز</h2>
-      <p class="lead">المعتمر بيختار مكان ماشافوش، ومعاه أسئلة كتير. فالمحتوى بيوريه الفندق من جوّه، ويجاوبه بمصدر، ويجهّزه للسفر، وكله بشكل واحد من أول البوست لحد الموقع.</p>
+      <h2>نوري المعتمر الفندق قبل ما يحجز</h2>
+      <p class="lead">المعتمر بيختار مكان ماشافوش. فالمحتوى بيوريه الفندق من برّه ومن جوّه، وكله بشكل واحد من أول البوست لحد الموقع.</p>
     </div>
     <figure><a href="https://dhilalharamen.github.io/dhilalharamen/" target="_blank" rel="noopener" aria-label="افتح موقع ظلال الحرمين"><img class="web" src="img/z-web.webp" width="1920" height="1185" loading="lazy" alt="الصفحة الرئيسية لموقع ظلال الحرمين: عنوان مقام يليق بالقاصدين، وخانات البحث عن فندق، وصورة فندق سنود الروضة"></a><figcaption>موقع للفنادق، والحجز بيتأكد على واتساب</figcaption></figure>
   </div>
@@ -346,8 +346,7 @@ const N={ // اسم ملف الصورة في فولدر img : عنوان الت�
  brush:'فرشتك دي ولا دي؟',sugar:'فيه كام مكعب سكر؟',opener:'أسنانك مش فتّاحة',piano:'سنّة واحدة بتفرق',fence:'واحدة بس مش في مكانها؟',
  site:'تحت الترميم',implant:'الأساس قبل الشكل',crown:'التركيب النهارده',ortho:'شدّة بسيطة',
  pro1:'بتفرش سنانك بقوة؟',pro2:'التبييض بيضعّف الأسنان؟',pro3:'كشف دوري كل 6 شهور',
- 'zq-watch':'هل يلبس المحرم الساعة؟','zq-plane':'متى أُحرم وأنا في الطائرة؟','zq-umbrella':'هل يستعمل المحرم المظلة؟','zq-hair':'الحلق أم التقصير؟',
- 'zb-papers':'حقيبة الأوراق','zb-men':'حقيبة الرجل','zb-women':'حقيبة المعتمرة','zb-map':'مسجد الجعرانة','z-arch':'فندق سنود الروضة',
+ 'z-arch':'فندق سنود الروضة',
  'z-vivian':'فندق فيفيان، الششة','z-voco':'فندق فوكو مكة، الاستقبال','z-musalla':'فندق فيفيان، المصلى','z-concorde':'فندق كونكورد منى'};
 const CLINIC=[
  {t:'كل تخصص وله فكرته',m:'نماذج لعيادات جلدية وأطفال وعيون وباطنة',a:'البوست الطبي بيتكرر من عيادة للتانية، مهما اختلف التخصص.',b:'فكرة من حياة المريض نفسه: ليمونة مكان غطا الكريم، رسمة طفل لدكتوره، لوحة نظر بتكلّمك، ولمبة تابلوه العربية.',i:['derm','peds','eye','internal']},
@@ -356,14 +355,12 @@ const CLINIC=[
  {t:'تحت الترميم',m:'نموذج لعيادة أسنان، 6 بوستات في السلسلة',a:'خطوات العلاج صعبة تتشرح في صورة واحدة.',b:'الضرس موقع شغل مصغّر: سقالة للحشو، وونش للتاج، وأساس للزرعة. كل علاج ليه مشهد.',i:['site','implant','crown','ortho']},
  {t:'سؤال وإجابة في قالب واحد',m:'نموذج لعيادة أسنان',a:'لما كل بوست يبقى بشكل، الصفحة مابتثبتش في دماغ حد.',b:'قالب ثابت: صورة كبيرة، وسؤال بخط واضح، وإجابة في سطرين. الكلام بيتغيّر والشكل واحد.',i:['pro1','pro2','pro3']}];
 const ZILAL=[
- {t:'سؤال المعتمر',d:'سؤال كل جمعة: الإجابة في سطر، وتفاصيلها في أربع خانات، والمصدر مكتوب تحت.',i:['zq-watch','zq-plane','zq-umbrella','zq-hair']},
- {t:'حقيبة المعتمر',d:'قايمة تجهيز على شكل شنطة، يحفظها ويرجع لها وهو بيجهّز. ومعاها خريطة للأماكن.',i:['zb-papers','zb-men','zb-women','zb-map']},
  {t:'الفنادق',d:'فنادق كتير ومستويات مختلفة، بقالب ثابت: العنوان، صورة كبيرة للمكان، وبيانات الحجز.',i:['z-arch','z-vivian','z-voco','z-concorde']}];
 const card=k=>`<button type="button" data-k="${k}" aria-label="اعرض تصميم: ${N[k]}"><img src="img/${k}.webp" alt="تصميم: ${N[k]}" loading="lazy"></button>`;
 const words=s=>`<div><h3>${s.t}</h3><p class="meta">${s.m}</p><dl><div><dt>التحدي</dt><dd>${s.a}</dd></div><div><dt>الفكرة</dt><dd>${s.b}</dd></div></dl></div>`;
 const study=s=>`<article class="case"><div class="lead-img">${card(s.i[0])}</div><div class="side">${words(s)}<div class="th" style="--c:${s.i.length-1}">${s.i.slice(1).map(card).join('')}</div></div></article>`;
 // حيطة البداية: كل تصميم من ستايل مختلف. الرقم بعد الاسم = العرض على الطول.
-$('wall').innerHTML=[['sd-goal','z-holiday','derm','brush'],['evict','sd-book','z-web 1.62','eye','zb-men'],['peds','r-c-implant .5625','site','piano']].map(c=>`<div>${c.map(x=>{const[k,r]=x.split(' ');return`<img src="img/${k}.webp" alt=""${r?` style="--r:${r}"`:''}>`}).join('')}</div>`).join('');
+$('wall').innerHTML=[['sd-goal','z-holiday','derm','brush'],['evict','sd-book','z-web 1.62','eye','z-arch'],['peds','r-c-implant .5625','site','piano']].map(c=>`<div>${c.map(x=>{const[k,r]=x.split(' ');return`<img src="img/${k}.webp" alt=""${r?` style="--r:${r}"`:''}>`}).join('')}</div>`).join('');
 $('sdbook').innerHTML=card('sd-book');
 $('sdwork').innerHTML=['sd-goal','sd-inside','sd-hadith'].map(card).join('');
 $('sets').innerHTML=CLINIC.map(study).join('');
