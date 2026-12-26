@@ -83,7 +83,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 </style>
 <header class="top"><div class="in">
   <a href="#top" aria-label="الحفناوي، أول الصفحة"><img src="img/logo.svg?v=2" alt="الحفناوي Medical Marketing" width="395" height="100"></a>
-  <nav aria-label="أقسام الصفحة"><a href="#sadeem">سديم</a><a href="#designs">شغل العيادات</a><a href="#about">عنّي</a><a href="#outside">خبرة تانية</a></nav>
+  <nav aria-label="أقسام الصفحة"><a href="#sadeem">سديم</a><a href="#designs">شغل العيادات</a><a href="#outside">خبرة تانية</a><a href="#about">عنّي</a></nav>
   <a class="btn sun" data-wa href="https://wa.me/201119093566">تواصل واتساب</a>
 </div></header>
 
@@ -210,31 +210,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 </div></section>
 
 <style>
-#about{background:var(--ice)}
-.me{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,6vw,88px);align-items:center}
-.photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
-.me .txt{font-size:18px;margin-top:18px;max-width:34em}
-.me dl{margin-top:34px}
-.me dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:2px 28px;padding:14px 0;border-top:1px solid var(--mist)}
-.me dt{font-weight:800}
-@media(max-width:760px){.me{grid-template-columns:minmax(0,1fr)}.me dl div{grid-template-columns:8em minmax(0,1fr);gap:2px 14px}}
-</style>
-<section class="band" id="about"><div class="in me">
-  <img class="photo" src="img/me.jpg" alt="مصطفى الحفناوي" width="928" height="1160" loading="lazy">
-  <div>
-    <h2>مسوّق فاهم العيادة من جوّه</h2>
-    <p class="txt">أنا خريج طب أسنان، وشغلي التسويق. بعرف المريض بيسأل عن إيه، والدكتور يقدر يقول إيه من غير مبالغة، وده أساس أي محتوى طبي بكتبه.</p>
-    <dl>
-      <div><dt>حاليًا</dt><dd>مدير تسويق لبراندين</dd></div>
-      <div><dt>المنصات</dt><dd>فيسبوك وإنستجرام</dd></div>
-      <div><dt>دراسة التسويق</dt><dd>دبلومة «3 في 1» مع د. إيهاب مسلّم</dd></div>
-      <div><dt>الشهادة</dt><dd>بكالوريوس طب الأسنان</dd></div>
-    </dl>
-  </div>
-</div></section>
-<style>
-.out{background:var(--navy);color:#fff;padding-block:clamp(44px,5vw,72px)}
-.out p{font-size:18px;margin-top:10px;max-width:36em;color:var(--ice)}
+.out{background:var(--ice);padding-block:clamp(44px,5vw,72px)}
+.out p{font-size:18px;margin-top:10px;max-width:36em}
 </style>
 <section class="band out" id="outside"><div class="in"><h2>وكمان برّه المجال الطبي</h2><p>غير سديم، بشتغل على تسويق ظلال الحرمين، فنادق وعمرة في مكة. نفس المنهج: نبني الثقة قبل ما نطلب البيع أو الحجز.</p></div></section>
 
@@ -294,6 +271,28 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 <section class="band reels" id="reels"><div class="in">
   <div><h2>جولات الفنادق بالفيديو</h2><p>فيديوهات طولية لظلال الحرمين، كل واحد بيقدّم حاجة واحدة بالترتيب. الكتابة على الشاشة بتوصّل المعنى حتى والصوت مقفول.</p></div>
   <div class="rl" id="rl"></div>
+</div></section>
+
+<style>
+#about{background:var(--ice)}
+.me{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,6vw,88px);align-items:center}
+.photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.me .txt{font-size:18px;margin-top:18px;max-width:34em}
+.me dl{margin-top:34px}
+.me dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:2px 28px;padding:14px 0;border-top:1px solid var(--mist)}
+.me dt{font-weight:800}
+@media(max-width:760px){.me{grid-template-columns:minmax(0,1fr)}.me dl div{grid-template-columns:8em minmax(0,1fr);gap:2px 14px}}
+</style>
+<section class="band" id="about"><div class="in me">
+  <img class="photo" src="img/me.jpg" alt="مصطفى الحفناوي" width="928" height="1160" loading="lazy">
+  <div>
+    <h2>مسوّق فاهم العيادة من جوّه</h2>
+    <p class="txt">أنا خريج طب أسنان، وشغلي التسويق. بعرف المريض بيسأل عن إيه، والدكتور يقدر يقول إيه من غير مبالغة، وده أساس أي محتوى طبي بكتبه.</p>
+    <dl>
+      <div><dt>دراسة التسويق</dt><dd>دبلومة «3 في 1» مع د. إيهاب مسلّم</dd></div>
+      <div><dt>الشهادة</dt><dd>بكالوريوس طب الأسنان</dd></div>
+    </dl>
+  </div>
 </div></section>
 
 </main>
