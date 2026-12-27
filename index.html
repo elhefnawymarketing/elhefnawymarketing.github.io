@@ -378,12 +378,12 @@ const R=[
 const LATER=[
  {f:'sadeem',t:'فاتك أسبوع؟ كمّل من الصفحة الجاية',d:'سديم، دفتر الإنجاز'},
  {f:'decay',t:'رحلة التسوس من جوّه الضرس',d:'3D واقعي، 27 ثانية'},
- {f:'why-molars',t:'ليه الضروس الخلفية بالذات؟',d:'موشن كولاج، 50 ثانية'},
  {f:'app',t:'تصوّر لتطبيق العيادة',d:'موشن، 26 ثانية'}];
 const reel=(r,v)=>`<div class="reel${r.w?' wide':''}"><div class="box" data-f="${r.f}">${v?`<video src="videos/${r.f}.mp4#t=1" preload="metadata" muted playsinline></video>`:`<img src="img/r-${r.f}.webp" alt="" loading="lazy">`}<button type="button" aria-label="شغّل: ${r.t}"><i class="pl"></i></button></div><b>${r.t}</b><span>${r.d}</span></div>`;
 $('rl').innerHTML=R.map(r=>reel(r)).join('');
 $('fl').innerHTML=[
  {f:'c-implant',t:'زراعة الأسنان خطوة بخطوة',d:'3D واقعي، 26 ثانية'},
+ {f:'c-molars',t:'ليه الضروس الخلفية بالذات؟',d:'موشن كولاج، 52 ثانية'},
  {f:'c-shady',t:'مشاكل العلاج الجزئي',d:'نموذج مونتاج، 53 ثانية'},
  {f:'c-xray',t:'تقدر تقرأ الأشعة دي؟',d:'قصة مرسومة بالعرض، 39 ثانية',w:1}].map(r=>reel(r)).join('');
 Promise.all(LATER.map(r=>fetch(`videos/${r.f}.mp4`,{method:'HEAD'}).then(x=>x.ok&&/video|octet/.test(x.headers.get('content-type')||'')?r:0,()=>0)))
