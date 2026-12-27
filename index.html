@@ -382,10 +382,10 @@ const reel=(r,v)=>`<div class="reel${r.w?' wide':''}"><div class="box" data-f="$
 $('rl').innerHTML=R.map(r=>reel(r)).join('');
 $('fl').innerHTML=[
  {f:'c-implant',t:'زراعة الأسنان خطوة بخطوة',d:'3D واقعي، 26 ثانية'},
+ {f:'c-shady',t:'مشاكل العلاج الجزئي',d:'نموذج مونتاج، 53 ثانية'},
  {f:'c-balila',t:'هل زراعة الأسنان مضمونة؟',d:'نموذج مونتاج، 47 ثانية'},
  {f:'c-app',t:'عيادتك في موبايل المريض',d:'تصوّر لتطبيق حجز، 24 ثانية'},
  {f:'c-molars',t:'ليه الضروس الخلفية بالذات؟',d:'موشن كولاج، 52 ثانية'},
- {f:'c-shady',t:'مشاكل العلاج الجزئي',d:'نموذج مونتاج، 53 ثانية'},
  {f:'c-xray',t:'تقدر تقرأ الأشعة دي؟',d:'قصة مرسومة بالعرض، 39 ثانية',w:1}].map(r=>reel(r)).join('');
 Promise.all(LATER.map(r=>fetch(`videos/${r.f}.mp4`,{method:'HEAD'}).then(x=>x.ok&&/video|octet/.test(x.headers.get('content-type')||'')?r:0,()=>0)))
  .then(a=>$('rl').insertAdjacentHTML('beforeend',a.filter(Boolean).map(r=>reel(r,1)).join('')));
