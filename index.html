@@ -168,37 +168,6 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 </div></section>
 
 <style>
-.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:12px 48px;align-items:end;margin-bottom:clamp(36px,5vw,68px)}
-.head p{font-size:18px;max-width:34em}
-[data-k]{display:block;width:100%;overflow:hidden}
-[data-k] img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}
-[data-k]:hover img{transform:scale(1.03)}
-.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
-.case+.case{margin-top:clamp(64px,8vw,120px)}
-.case:nth-child(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.case:nth-child(even) .lead-img{order:2}
-.side{display:flex;flex-direction:column;justify-content:space-between;gap:32px}
-.case h3{font-size:clamp(26px,3vw,38px);line-height:1.4}
-.case .meta{color:var(--soft);font-weight:500;margin-top:6px}
-.case dl{display:grid;gap:16px;margin-top:26px}
-.case dl div{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:0 16px}
-.case dt{font-weight:800}
-.case dd{max-width:34em}
-.th{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:12px}
-@media(max-width:820px){
-  .head{grid-template-columns:minmax(0,1fr)}
-  .case,.case:nth-child(even){grid-template-columns:minmax(0,1fr);gap:22px}
-  .case:nth-child(even) .lead-img{order:0}
-  .case dl div{grid-template-columns:minmax(0,1fr)}
-  .th{gap:8px}
-}
-</style>
-<section class="band" id="designs"><div class="in">
-  <div class="head"><h2>تصاميم العيادات</h2><p>كل سلسلة مبنية على فكرة واحدة. الشكل ثابت والمحتوى بيتغيّر، فالصفحة تتعرف من أول نظرة. اضغط على أي تصميم لعرضه كامل.</p></div>
-  <div id="sets"></div>
-</div></section>
-
-<style>
 .films{display:flex;gap:16px;align-items:flex-start}
 .films>.reel{flex:.5625 1 0}
 .films>.wide{flex:1.7778 1 0}
@@ -220,6 +189,30 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
   <div><h2>فيديوهات العيادات</h2><p>من 3D يشرح العلاج من جوّه، لمونتاج كلام الدكتور، لقصة مرسومة. اضغط على أي فيديو يشتغل مكانه.</p></div>
   <div class="films" id="fl"></div>
 </div></section>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:12px 48px;align-items:end;margin-bottom:clamp(36px,5vw,68px)}
+.head p{font-size:18px;max-width:34em}
+[data-k]{display:block;width:100%;overflow:hidden}
+[data-k] img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}
+[data-k]:hover img{transform:scale(1.03)}
+#sets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px 18px}
+.case h3{font-size:19px;line-height:1.5;margin-top:14px}
+.case .meta{color:var(--soft);font-size:15px;line-height:1.6;margin-top:4px}
+.th{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:12px}
+@media(max-width:820px){
+  .head{grid-template-columns:minmax(0,1fr)}
+  #sets{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--g));padding-inline:var(--g);scroll-padding-inline:var(--g);scrollbar-width:none}
+  #sets::-webkit-scrollbar{display:none}
+  .case{flex:0 0 min(66%,270px);scroll-snap-align:start}
+  .th{gap:8px}
+}
+</style>
+<section class="band" id="designs"><div class="in">
+  <div class="head"><h2>تصاميم العيادات</h2><p>كل سلسلة مبنية على فكرة واحدة. الشكل ثابت والمحتوى بيتغيّر، فالصفحة تتعرف من أول نظرة. اضغط على أي سلسلة وقلّب في تصاميمها.</p></div>
+  <div id="sets"></div>
+</div></section>
+
 
 <style>
 .out{background:var(--ice);padding-block:clamp(44px,5vw,72px)}
@@ -365,7 +358,7 @@ const ZILAL=[
  {t:'الفنادق',d:'فنادق كتير ومستويات مختلفة، بقالب ثابت: العنوان، صورة كبيرة للمكان، وبيانات الحجز.',i:['z-arch','z-vivian','z-voco','z-concorde']}];
 const card=k=>`<button type="button" data-k="${k}" aria-label="اعرض تصميم: ${N[k]}"><img src="img/${k}.webp" alt="تصميم: ${N[k]}" loading="lazy"></button>`;
 const words=s=>`<div><h3>${s.t}</h3><p class="meta">${s.m}</p><dl><div><dt>التحدي</dt><dd>${s.a}</dd></div><div><dt>الفكرة</dt><dd>${s.b}</dd></div></dl></div>`;
-const study=s=>`<article class="case"><div class="lead-img">${card(s.i[0])}</div><div class="side">${words(s)}<div class="th" style="--c:${s.i.length-1}">${s.i.slice(1).map(card).join('')}</div></div></article>`;
+const study=s=>`<article class="case">${card(s.i[0])}<div hidden>${s.i.slice(1).map(card).join('')}</div><h3>${s.t}</h3><p class="meta">${s.m}</p></article>`;
 // حيطة البداية: كل تصميم من ستايل مختلف. الرقم بعد الاسم = العرض على الطول.
 $('wall').innerHTML=[['sd-goal','z-holiday','derm','brush'],['evict','sd-book','z-web 1.62','eye','z-arch'],['peds','r-c-implant .5625','site','piano']].map(c=>`<div>${c.map(x=>{const[k,r]=x.split(' ');return`<img src="img/${k}.webp" alt=""${r?` style="--r:${r}"`:''}>`}).join('')}</div>`).join('');
 $('sdbook').innerHTML=card('sd-book');
