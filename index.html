@@ -94,8 +94,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 <section class="hero"><div class="in">
   <div class="say">
     <p class="who">تسويق طبي للعيادات، بكل التخصصات</p>
-    <h1>مريضك بيسأل، وصفحتك لازم ترد</h1>
-    <p class="sub">بنحوّله لمحتوى طبي واضح، من غير مبالغة، على فيسبوك وإنستجرام: تصاميم وريلز وهوية ليها شكل ثابت المرضى يعرفوه.</p>
+    <h1><span>مريضك بيسأل،</span> <span>وصفحتك لازم ترد</span></h1>
+    <p class="sub">بنحوّل سؤاله لمحتوى طبي واضح، من غير مبالغة، على فيسبوك وإنستجرام: تصاميم وريلز وهوية ليها شكل ثابت المرضى يعرفوه.</p>
     <div><a class="btn sun" data-wa href="https://wa.me/201119093566">تواصل معايا على واتساب</a><a href="#designs">شوف شغل العيادات</a></div>
   </div>
   <div class="wall" id="wall" aria-hidden="true"></div>
@@ -334,6 +334,25 @@ dialog::backdrop{background:#002c51}
 </style>
 <dialog id="dlg" aria-label="عرض التصميم"><div class="lb"><button type="button" id="x">إغلاق</button><img id="big" alt=""><div><button type="button" id="prev">السابق</button><p id="cap"></p><button type="button" id="next">التالي</button></div></div></dialog>
 
+<style>
+/* مقاس واحد لكل مستوى عنوان */
+h2,.sad h2,.zil h2,.end h2{font-size:clamp(28px,3vw,40px);line-height:1.4}
+.say h1{font-size:clamp(34px,3.7vw,54px);line-height:1.45}
+.say h1 span{display:block}
+.say h1 span+span{color:var(--sun)}
+.say .who{color:#fff;font-size:clamp(16px,1.3vw,18px)}
+.sad .fig dd{font-size:clamp(28px,3.4vw,44px)}
+.offer h3,.case h3,.set h3,.sad li b{font-size:19px;line-height:1.55}
+.sad .lead,.zil .lead,.sad .meta,.head p,.me .txt,.out p,.end p,.say .sub,.reels .in>div:first-child p{font-size:17px}
+/* كل عناوين الأقسام بنفس الترتيب: العنوان وتحته الكلام */
+.head{display:block}
+.head p{margin-top:14px;max-width:40em}
+/* لمسة أصفر */
+h2::after{content:"";display:block;width:56px;height:5px;margin-top:10px;background:var(--sun)}
+.sad h2 span{background:none}
+.end h2::after{background:var(--navy)}
+.offer .in>div{border-top:3px solid var(--sun);padding-top:14px}
+</style>
 <script>
 {
 const $=i=>document.getElementById(i);
